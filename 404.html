@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Page not found | Tiger Security Services</title><meta name="robots" content="noindex"><meta name="description" content="Security guard agency since 1985, serving across India. Trained guards for offices, housing societies, factories, hospitals and events. Free site visit. Call 022 2925 1303."><link rel="canonical" href="https://www.tigersecurityservices.in/"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#7a0b13"><meta name="geo.region" content="IN-MH"><meta name="geo.placename" content="Mumbai">
+<meta property="og:type" content="website"><meta property="og:title" content="Security Guard Agency | Tiger Security Services"><meta property="og:description" content="Security guard agency since 1985, serving across India. Trained guards for offices, housing societies, factories, hospitals and events. Free site visit. Call 022 2925 1303."><meta property="og:url" content="https://www.tigersecurityservices.in/"><meta property="og:image" content="https://www.tigersecurityservices.in/images/logo.png">
+<meta name="twitter:card" content="summary"><link rel="icon" href="/images/favicon.png" type="image/png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;display=swap"><style>
+/* Layout: white institutional page. Hero pairs the headline with a live 24-hour watch dial (three 8-hour shifts, current India time).
+   Services read as a ledger, not cards. One ink band for the control room. Pan-India shown as a tile map. Client list shown as a redacted register.
+   Red is used for actions and the map only; gold is a fine detail. */
+:root{
+  --paper:#ffffff; --stone:#f4f2f1; --ink:#1d1517; --ink2:#2a2023; --muted:#625a5c; --line:#e3dedb;
+  --crimson:#8c1520; --crimson-d:#6d0f18; --gold:#b58a2b; --gold-text:#80600f; --gold-l:#dcb862;
+  --on-ink:#f8f4ec; --on-ink-muted:#bfb5b4; --line-ink:#ffffff26; --ok:#1f7a45;
+  --f-display:'Newsreader',Georgia,'Times New Roman',serif;
+  --f-body:'Hanken Grotesk','Segoe UI',Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.65;margin:0}
+a{color:inherit}
+button{font-family:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:2px solid var(--crimson);outline-offset:3px}
+.ink :focus-visible,.top-util :focus-visible,footer.site :focus-visible{outline-color:var(--gold-l)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);font-weight:500;margin:0;text-wrap:balance;letter-spacing:-.012em}
+h2.sec{font-size:clamp(30px,3.6vw,46px);line-height:1.1}
+h3{font-size:22px;line-height:1.2}
+p{margin:0}
+.lead{font-size:18px;color:var(--muted);max-width:56ch}
+.ico{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.num{font-variant-numeric:tabular-nums}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px/1 var(--f-body);padding:15px 26px;border:1px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;cursor:pointer;border-radius:2px;transition:background .15s,color .15s,border-color .15s}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.pri{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.btn.pri:hover{background:var(--crimson-d);border-color:var(--crimson-d)}
+.btn.gold{background:var(--gold-l);border-color:var(--gold-l);color:var(--ink)}
+.btn.gold:hover{background:#fff;border-color:#fff}
+.btn.onink{border-color:#ffffff66;color:#fff}
+.btn.onink:hover{background:#fff;color:var(--ink)}
+
+/* utility bar + header */
+.top-util{background:var(--ink);color:var(--on-ink-muted);font-size:13px}
+.top-util .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 28px;padding-block:8px}
+.top-util .grp{display:flex;flex-wrap:wrap;gap:2px 22px}
+.top-util a{color:var(--gold-l);text-decoration:none;font-weight:500}
+.top-util a:hover{text-decoration:underline}
+.top{background:var(--paper);position:sticky;top:env(safe-area-inset-top,0px);z-index:20;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+.top .wrap{display:flex;align-items:center;gap:28px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;margin-right:auto}
+.mk{width:50px;height:50px;flex:none;border-radius:50%;background:url(data:image/png;base64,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) center/cover no-repeat}
+.brand b{display:block;font-family:var(--f-display);font-weight:600;font-size:23px;line-height:1.05;letter-spacing:-.01em}
+.brand span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav li{position:relative}
+nav li>a,nav li>button{display:block;background:none;border:0;color:var(--ink);font-size:15px;padding:10px 13px;text-decoration:none;cursor:pointer;position:relative}
+nav li>a::after,nav li>button::after{content:"";position:absolute;left:13px;right:13px;bottom:5px;height:2px;background:var(--crimson);transform:scaleX(0);transform-origin:left;transition:transform .2s}
+nav li:hover>a::after,nav li:hover>button::after,nav li:focus-within>a::after,nav li:focus-within>button::after{transform:scaleX(1)}
+.dd{position:absolute;left:0;top:100%;min-width:250px;background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--crimson);padding:8px 0;display:none;box-shadow:0 18px 40px #1d15171a}
+nav li:hover .dd,nav li:focus-within .dd{display:block}
+.dd a{display:block;padding:9px 20px;font-size:14.5px;text-decoration:none}
+.dd a:hover{background:var(--stone);color:var(--crimson)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer;border-radius:2px}
+@media (max-width:1040px){
+  .burger{display:block}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);max-height:75vh;overflow:auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding-block:8px}
+  nav li>a,nav li>button{padding:14px 0;width:100%;text-align:left;border-bottom:1px solid var(--line)}
+  nav li>a::after,nav li>button::after{display:none}
+  .dd{display:none!important}
+  .top .btn{display:none}
+}
+
+/* hero */
+.hero{padding-block:76px 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}
+h1{font-size:clamp(42px,5.7vw,80px);line-height:1.03;letter-spacing:-.02em;font-weight:500}
+.hero .sub{font-family:var(--f-display);font-size:clamp(20px,2.1vw,26px);line-height:1.35;color:var(--muted);margin-top:22px;max-width:30ch;font-weight:400}
+.hero .lead{margin-top:20px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:34px;align-items:center}
+.ctas .tel{font-size:15px;color:var(--muted);margin-left:6px}
+.ctas .tel a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+.dialbox{position:relative;max-width:500px;margin-inline:auto;width:100%}
+.dialbox::before{content:"";position:absolute;inset:4% ;border-radius:50%;background:var(--stone)}
+.dial{position:relative;display:block;width:100%;height:auto}
+.dial text{font-family:var(--f-body);fill:var(--muted)}
+.dial .t-time{font-family:var(--f-display);font-size:50px;fill:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.dial .t-small{font-size:12.5px}
+.dial .t-shift{font-size:14px;fill:var(--ink);font-weight:600}
+.dial .t-hr{font-size:13px;fill:var(--muted);font-weight:500}
+.dial .sh{fill:#e7e1dd;transition:fill .4s}
+.dial .sh.on{fill:var(--crimson)}
+.dial .sl{font-size:15px;font-weight:600;fill:var(--muted)}
+.dial .sl.on{fill:#fff}
+
+
+.lg{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-size:14px;color:var(--muted);position:relative}
+.lg li::before{content:"";display:inline-block;width:9px;height:9px;background:#d9d2ce;margin-right:8px}
+.lg li.on{color:var(--ink);font-weight:600}
+.lg li.on::before{background:var(--crimson)}
+.dialcap{font-size:14px;color:var(--muted);text-align:center;margin-top:14px;max-width:38ch;margin-inline:auto;position:relative}
+@media (max-width:900px){.hero{padding-block:44px 48px}.hero .wrap{grid-template-columns:1fr;gap:44px}}
+
+/* credentials */
+.creds{border-block:1px solid var(--line)}
+.creds .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.cred{padding:30px 26px 28px 0;min-width:0}
+.cred+.cred{padding-left:26px;border-left:1px solid var(--line)}
+.cred b{display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(34px,4vw,50px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.cred span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted)}
+@media (max-width:760px){.creds .wrap{grid-template-columns:1fr 1fr}.cred:nth-child(3){padding-left:0;border-left:0}.cred:nth-child(n+3){border-top:1px solid var(--line)}}
+
+section{padding-block:96px}
+.stone{background:var(--stone)}
+.ink{background:var(--ink);color:var(--on-ink)}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:20px 48px;flex-wrap:wrap;margin-bottom:48px}
+.shead p{max-width:44ch;color:var(--muted)}
+.ink .shead p{color:var(--on-ink-muted)}
+@media (max-width:700px){section{padding-block:64px}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}
+.about h2{max-width:14ch}
+.about .body p{color:var(--muted);max-width:60ch;margin-bottom:16px}
+.founder{margin-top:30px;padding-top:22px;border-top:2px solid var(--gold);max-width:60ch}
+.founder q{font-family:var(--f-display);font-size:22px;line-height:1.4;display:block;quotes:none;margin-bottom:14px}
+.founder cite{font-style:normal;font-size:14.5px;color:var(--muted)}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}}
+
+.note-wrap{margin-top:80px}
+.fnote{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:72px;padding-top:56px;border-top:2px solid var(--gold);align-items:start}
+.fside .mk.big{width:128px;height:128px;margin-bottom:26px;display:block}
+.fside h2{max-width:11ch}
+.ftext p{color:var(--muted);max-width:62ch;margin-bottom:18px;font-size:17px}
+.ftext p.open,.ftext p.close{font-family:var(--f-display);font-size:clamp(22px,2.2vw,27px);line-height:1.38;color:var(--ink);max-width:36ch}
+.ftext p.open{margin-bottom:26px}
+.ftext p.close{margin-top:30px;margin-bottom:0}
+.sign{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);max-width:62ch}
+.sign b{display:block;font-family:var(--f-display);font-weight:600;font-size:24px}
+.sign span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.sign em{display:block;font-family:var(--f-display);font-size:19px;color:var(--crimson);margin-top:14px}
+@media (max-width:860px){.note-wrap{margin-top:56px}.fnote{grid-template-columns:1fr;gap:28px;padding-top:40px}.fside .mk.big{width:96px;height:96px;margin-bottom:18px}}
+/* services ledger */
+.group{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:32px;padding-block:34px;border-top:1px solid var(--line)}
+.group:last-child{border-bottom:1px solid var(--line)}
+.group>h3{font-size:26px}
+.group>h3 small{display:block;font-family:var(--f-body);font-size:14px;color:var(--muted);margin-top:8px;font-weight:400;letter-spacing:0;line-height:1.5;max-width:24ch}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 40px}
+.items a{display:block;padding:14px 0 16px;text-decoration:none;border-bottom:1px solid transparent;position:relative}
+.items b{display:block;font-family:var(--f-display);font-weight:500;font-size:21px;line-height:1.2;transition:color .15s}
+.items span{display:block;font-size:15px;color:var(--muted);margin-top:4px;max-width:44ch}
+.items a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .25s}
+.items a:hover b{color:var(--crimson)}
+.items a:hover::after{width:100%}
+@media (max-width:860px){.group{grid-template-columns:1fr;gap:14px}.group>h3 small{max-width:none}.items{grid-template-columns:1fr}}
+
+/* sectors */
+.sectors{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.sector{padding-block:22px;border-top:1px solid var(--line)}
+.sector h3{font-size:21px;margin-bottom:6px}
+.sector p{color:var(--muted);font-size:15px;max-width:50ch}
+@media (max-width:760px){.sectors{grid-template-columns:1fr}}
+
+/* control room */
+.ops{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+.ops dl{margin:34px 0 0;display:grid;gap:0}
+.ops dl>div{padding-block:18px;border-top:1px solid var(--line-ink)}
+.ops dt{font-family:var(--f-display);font-size:21px;color:#fff;margin-bottom:4px}
+.ops dd{margin:0;color:var(--on-ink-muted);font-size:15px}
+.feeds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note{font-size:13.5px;color:var(--muted);margin-top:14px}
+.ink .note{color:var(--on-ink-muted)}
+@media (max-width:900px){.ops{grid-template-columns:1fr;gap:36px}}
+
+.included{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:72px;align-items:start}
+.inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.inc li{position:relative;padding:22px 0 24px 34px;border-top:1px solid var(--line)}
+.inc li::before{content:"";position:absolute;left:2px;top:30px;width:15px;height:8px;border-left:2.5px solid var(--crimson);border-bottom:2.5px solid var(--crimson);transform:rotate(-45deg)}
+.inc b{display:block;font-family:var(--f-display);font-weight:500;font-size:21px;line-height:1.2;margin-bottom:4px}
+.inc span{display:block;font-size:15px;color:var(--muted);max-width:40ch}
+@media (max-width:900px){.included{grid-template-columns:1fr;gap:30px}}
+@media (max-width:620px){.inc{grid-template-columns:1fr}}
+.opsgrid{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 36px}
+.opsgrid>div{border-top:2px solid var(--gold-l);padding-top:22px}
+.opsgrid dt{font-family:var(--f-display);font-size:24px;line-height:1.2;color:#fff;margin-bottom:10px}
+.opsgrid dd{margin:0;color:var(--on-ink-muted);font-size:16px;max-width:30ch}
+@media (max-width:980px){.opsgrid{grid-template-columns:1fr 1fr;gap:34px 36px}}
+@media (max-width:520px){.opsgrid{grid-template-columns:1fr}}
+/* video tiles */
+.vid{position:relative;background:#15100f;overflow:hidden;color:#fff}
+.vid canvas{display:block;width:100%;aspect-ratio:16/9;max-width:100%}
+.feeds .vid canvas{aspect-ratio:4/3}
+.vid .tag{position:absolute;left:10px;top:10px;font-size:12px;font-weight:500;background:#15100fcc;padding:4px 9px;display:flex;align-items:center;gap:7px}
+.vid .tag i{width:7px;height:7px;border-radius:50%;background:#ff4d3d;animation:blink 1.3s steps(2) infinite}
+.vid .ctrl{position:absolute;right:10px;bottom:10px;display:flex;gap:8px;align-items:center}
+.vid .ctrl span{font-size:12px;background:#15100fcc;padding:4px 8px;font-variant-numeric:tabular-nums}
+.pp{width:38px;height:38px;border-radius:50%;border:0;background:var(--gold-l);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.pp svg{width:15px;height:15px;fill:currentColor;stroke:none}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.vgrid>*{min-width:0}
+.vcap{padding-top:16px}
+.vcap h3{font-size:21px;margin-bottom:4px}
+.vcap p{font-size:14.5px;color:var(--muted)}
+@keyframes blink{50%{opacity:.2}}
+@media (max-width:900px){.vgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.vgrid{grid-template-columns:1fr}}
+
+/* process */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0 28px;counter-reset:s}
+.steps li{border-top:3px solid var(--ink);padding-top:20px;min-width:0}
+.steps li:first-child{border-top-color:var(--crimson)}
+.steps .n{font-family:var(--f-display);font-size:32px;line-height:1;color:var(--gold-text);display:block;margin-bottom:14px;font-variant-numeric:tabular-nums}
+.steps h3{font-size:21px;margin-bottom:8px}
+.steps p{font-size:15px;color:var(--muted)}
+@media (max-width:980px){.steps{grid-template-columns:1fr 1fr;gap:34px 28px}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* network + tile map */
+.net{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:64px;align-items:center}
+.net h2{margin-bottom:16px}
+.statelist{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:10px 34px;font-size:15.5px}
+.statelist li::before{content:"";display:inline-block;width:9px;height:9px;background:var(--crimson);margin-right:10px}
+.hqcard{margin-top:32px;padding:22px 24px;background:var(--paper);border-left:3px solid var(--crimson);max-width:520px}
+.hqcard h3{font-size:22px;margin-bottom:8px}
+.hqcard p{font-size:15.5px;color:var(--muted)}
+.hqcard p a{color:var(--ink);font-weight:600;text-decoration:none}
+.tilemap{width:100%;max-width:560px;margin-inline:auto;display:block;height:auto}
+.tilemap text{font-family:var(--f-body)}
+.maplg{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;font-size:14px}
+.maplg li{display:flex;align-items:center;gap:9px}
+.maplg i{width:14px;height:14px;display:block;border-radius:2px}
+.areas{margin-top:22px;font-size:15px;color:var(--muted);max-width:52ch}
+@media (max-width:900px){.net{grid-template-columns:1fr;gap:40px}}
+@media (max-width:520px){.statelist{grid-template-columns:1fr 1fr}}
+
+/* confidential register */
+.priv{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:64px;align-items:center}
+.priv h2{margin-bottom:18px}
+.priv .why{color:var(--muted);max-width:52ch;margin-bottom:14px}
+.priv .strong{font-family:var(--f-display);font-size:23px;line-height:1.35;color:var(--ink);margin-bottom:18px;max-width:30ch}
+.reg{position:relative;background:var(--paper);border:1px solid var(--line);padding:26px 28px 14px;box-shadow:0 1px 0 var(--line)}
+.reg h3{font-size:19px;color:var(--muted);font-weight:500;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.reg ol{list-style:none;margin:0;padding:0}
+.reg li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;padding-block:15px;border-bottom:1px solid var(--line);font-size:15px}
+.reg li i{display:block;height:15px;background:var(--ink);border-radius:1px}
+.stamp{position:absolute;right:20px;top:-18px;transform:rotate(5deg);background:var(--paper);border:2px solid var(--crimson);color:var(--crimson);font-family:var(--f-display);font-weight:600;font-size:19px;padding:5px 14px;letter-spacing:.02em}
+@media (max-width:900px){.priv{grid-template-columns:1fr;gap:44px}}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.quotes figure{margin:0;border-top:2px solid var(--ink);padding-top:22px;display:flex;flex-direction:column;gap:18px}
+.quotes blockquote{margin:0;font-family:var(--f-display);font-size:21px;line-height:1.4}
+.quotes figcaption{font-size:14px;color:var(--muted);margin-top:auto}
+@media (max-width:860px){.quotes{grid-template-columns:1fr;gap:34px}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:72px;align-items:start}
+.faq .side{position:sticky;top:110px}
+.faq .side p{color:var(--muted);margin:16px 0 26px;max-width:34ch}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 52px 22px 0;font-family:var(--f-display);font-weight:500;font-size:21px;line-height:1.3;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-7px;background:linear-gradient(var(--crimson),var(--crimson)) center/100% 2px no-repeat,linear-gradient(var(--crimson),var(--crimson)) center/2px 100% no-repeat;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 52px 24px 0;color:var(--muted);max-width:62ch}
+@media (max-width:900px){.faq{grid-template-columns:1fr;gap:34px}.faq .side{position:static}}
+
+/* careers strip */
+.careers .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap}
+.careers p{color:var(--muted);max-width:52ch;margin-top:12px}
+
+.urgent-in{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap}
+.urgent p{color:var(--on-ink-muted);margin-top:10px}
+.urgent .ctas{margin-top:0}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:80px;align-items:start}
+.contact h2{margin-bottom:30px}
+.cdet{display:grid;gap:26px}
+.cdet h3{font-family:var(--f-body);font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px;letter-spacing:0}
+.cdet .big{font-family:var(--f-display);font-size:clamp(28px,3vw,36px);line-height:1.15;display:block;text-decoration:none;font-variant-numeric:tabular-nums}
+.cdet .big:hover{color:var(--crimson)}
+.cdet p{font-size:17px}
+form{display:grid;gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:7px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-weight:400;font-size:16px;padding:13px 14px;border:1px solid #cfc8c4;background:var(--paper);color:var(--ink);border-radius:2px;width:100%;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:var(--crimson);outline:none;box-shadow:0 0 0 3px #8c152026}
+textarea{min-height:110px;resize:vertical}
+.thanks{font-size:14px;color:var(--ok);min-height:20px}
+@media (max-width:900px){.contact{grid-template-columns:1fr;gap:44px}}
+@media (max-width:480px){.two{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:var(--ink);color:var(--on-ink-muted);font-size:15px;border-top:4px solid var(--gold)}
+.fcols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:40px;padding-block:60px 40px}
+.fcols>*{min-width:0}
+.fcols h4{font-family:var(--f-display);font-weight:500;font-size:19px;color:#fff;margin:0 0 14px}
+.fcols a{display:block;text-decoration:none;padding:4px 0}
+.fcols a:hover{color:var(--gold-l)}
+.fcols p{margin-bottom:8px;overflow-wrap:anywhere}
+.fbrand{display:flex;align-items:center;gap:13px;margin-bottom:16px;color:#fff}
+.fbrand b{font-family:var(--f-display);font-weight:600;font-size:23px;line-height:1.1}
+.legal{border-top:1px solid var(--line-ink)}
+.legal .wrap{display:flex;justify-content:space-between;gap:10px 28px;flex-wrap:wrap;padding-block:20px;font-size:13.5px}
+@media (max-width:860px){.fcols{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.fcols{grid-template-columns:1fr}}
+
+/* dock + modal */
+.dock{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.dock .btn{padding:13px 20px;font-size:14px;box-shadow:0 8px 24px #1d151733;background:var(--paper)}
+.dock .btn.call{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.dock .btn.wa::before{content:"";width:9px;height:9px;border-radius:50%;background:#25a85a}
+@media (max-width:700px){
+  .dock{left:0;right:0;bottom:0;flex-direction:row;gap:0;background:var(--ink);padding:0 env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+  .dock .btn{flex:1;border:0;border-radius:0;box-shadow:none;padding:16px 6px;background:var(--ink);color:#fff}
+  .dock .btn.call{background:var(--crimson)}
+  .dock .btn.enq{background:var(--gold-l);color:var(--ink)}
+  body{padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}
+}
+.modal{position:fixed;inset:0;z-index:50;background:#1d1517bb;display:grid;place-items:center;padding:16px}
+.panel{background:var(--paper);width:100%;max-width:540px;max-height:92vh;overflow:auto;padding:32px;border-top:4px solid var(--crimson)}
+.panel h2{font-size:34px;margin-bottom:6px}
+.panel p.s{color:var(--muted);margin-bottom:22px;font-size:15px}
+.x{float:right;background:none;border:1px solid var(--line);color:var(--ink);width:36px;height:36px;cursor:pointer;font-size:20px;line-height:1;border-radius:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vid .tag i{animation:none}.btn,.items a::after,nav li>a::after{transition:none}}
+.inc.why li::before{display:none}.inc.why li{padding-left:0}.brand{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px;align-items:start}.brand .mk.big{width:96px;height:96px}.brand p{color:var(--muted);max-width:62ch;margin-top:14px}@media(max-width:640px){.brand{grid-template-columns:1fr;gap:20px}}sup.tm{font-family:var(--f-body);font-size:.46em;font-weight:400;line-height:0;vertical-align:super;margin-left:.06em;letter-spacing:0}.guardbox{position:relative;max-width:440px;margin-inline:auto}.guard{display:block;width:100%;height:auto}.onduty{position:absolute;left:0;top:34px;margin:0;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:8px 16px;font-size:14px;font-weight:500;white-space:nowrap}.onduty .dot{width:9px;height:9px;border-radius:50%;background:#2e9d57}.watch{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:64px;align-items:center}.watch .dialbox::before{background:#fff}@media(max-width:860px){.watch{grid-template-columns:1fr;gap:28px}}@media(max-width:860px){.hero .wrap>div:nth-child(2){order:-1}.guardbox{max-width:280px}.onduty{top:12px;left:-4px;font-size:13px;padding:6px 12px}}.ph{position:relative;background:#14100f;color:#fff;overflow:hidden}.phbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14100f 0,#14100f 38%,rgba(20,16,15,.55) 52%,rgba(20,16,15,0) 66%)}.phc{position:relative;z-index:1;display:flex;align-items:center;min-height:clamp(480px,42vw,600px);padding-block:56px}.phtext{max-width:540px}.ph h1{color:#fff}.ph .sub{font-family:var(--f-display);font-size:clamp(20px,2.1vw,26px);line-height:1.35;color:#e9dfd8;margin-top:20px;max-width:30ch}.ph .lead{margin-top:18px;color:#cfc4be}.ph .tel{color:#cfc4be}.ph .tel a{color:#fff;border-color:var(--gold-l)}.btn.ghost{background:transparent;color:#fff;border-color:#ffffff88}.btn.ghost:hover{background:#ffffff1a}
+.pfig{margin-top:64px}.pfig figure,.crfig{margin:0}.pfig img,.crfig img,.gal img{display:block;width:100%;height:auto;object-fit:cover}.pfig figcaption,.crfig figcaption{font-size:14px;color:var(--muted);margin-top:10px}.crfig{margin-bottom:40px}.crfig figcaption{color:var(--on-ink-muted)}.crfig img{max-height:520px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 20px}.gal figure{margin:0}.gal img{aspect-ratio:3/2}.gal figcaption{padding-top:12px}.gal figcaption b{display:block;font-family:var(--f-display);font-weight:500;font-size:19px;line-height:1.2}.gal figcaption span{display:block;font-size:14px;color:var(--muted);margin-top:3px}
+@media(max-width:1000px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:860px){.ph::after{display:none}.phbg{position:relative;display:block;height:260px;object-position:100% center}.phc{min-height:0;padding-block:32px 40px}.pfig{margin-top:40px}}@media(max-width:480px){.gal{grid-template-columns:1fr}}
+/* phones and small tablets: 16px text, 44px tap targets */
+@media (max-width:860px){
+.grp span,.grp a,.brand span,.burger,.btn,.tel,.tel a,.lg li,.dialcap,.cred>span,figcaption,figcaption span,.sign span,.inc li span,.group h3 small,.items span,.items a span,.sector p,.steps li p,.statelist li,.hqcard p,.hqcard a,.areas,.maplg li,.note,.cdet h3,form label,.legal span,.dock .btn,footer a,footer span,ol>li>span:not(.n){font-size:16px!important}
+.grp a{display:inline-flex;align-items:center;min-height:44px}.top-util .grp+.grp{display:none}.top-util .grp{gap:0 22px}
+.burger{min-height:44px;min-width:44px}
+.tel a,.hqcard p a,.cdet a.big{display:inline-flex;align-items:center;min-height:44px}
+footer .wrap div>a,footer p>a{display:flex;align-items:center;min-height:44px}
+.btn,.dock .btn,button.btn{min-height:48px}
+img,svg,video,iframe,canvas{max-width:100%}
+.cdet p,.side p,.careers p,.urgent-in p{font-size:max(16px,1em)}.fcols p,.modal p,.thanks{font-size:16px!important}
+}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Tiger Security Services", "url": "https://www.tigersecurityservices.in/", "logo": "https://www.tigersecurityservices.in/images/logo.png", "image": "https://www.tigersecurityservices.in/images/logo.png", "foundingDate": "1985", "telephone": "+91-22-29251303", "email": "tigergroupcompany@gmail.com", "contactPoint": {"@type": "ContactPoint", "telephone": "+91-98707-00860", "contactType": "customer service", "areaServed": "IN"}, "address": {"@type": "PostalAddress", "streetAddress": "Plot No. 92, Union Compound, Marol Maroshi Road, Marol, Andheri (East)", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "postalCode": "400059", "addressCountry": "IN"}, "areaServed": [{"@type": "State", "name": "Maharashtra"}, {"@type": "State", "name": "Madhya Pradesh"}, {"@type": "State", "name": "Rajasthan"}, {"@type": "State", "name": "Uttar Pradesh"}, {"@type": "State", "name": "Karnataka"}, {"@type": "State", "name": "Delhi"}, {"@type": "State", "name": "Haryana"}, {"@type": "State", "name": "Punjab"}, {"@type": "State", "name": "Gujarat"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Security services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Manned guarding"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Event security and bouncers"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Corporate security"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Residential society security"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Industrial and warehouse security"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Patrol and response"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CCTV and surveillance"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Alarm and access control"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bodyguards and personal security"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Armed guards"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cash vans"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Trained guard dogs"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Security audit"}}]}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I hire security guards in Mumbai?", "acceptedAnswer": {"@type": "Answer", "text": "Send an enquiry or call us. We visit the site, agree the number of guards, shifts and duties, send a written quote, and start deployment once you approve."}}, {"@type": "Question", "name": "How long has Tiger\u00ae Security Services been in business?", "acceptedAnswer": {"@type": "Answer", "text": "Tiger\u00ae Security Services has served clients in Mumbai since 1985."}}, {"@type": "Question", "name": "How much does a security guard cost in Mumbai?", "acceptedAnswer": {"@type": "Answer", "text": "The price depends on the number of guards, workflow, supervision, weekly offs and statutory costs such as wages, PF and ESIC. We give a written quote after a site visit so there are no surprises."}}, {"@type": "Question", "name": "Why do I need a security service?", "acceptedAnswer": {"@type": "Answer", "text": "A trained guard deters theft, controls who enters, responds to emergencies and keeps records that protect you with insurers and the police."}}, {"@type": "Question", "name": "Is Tiger\u00ae Security Services certified and licensed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tiger\u00ae Security Services is ISO 9001 certified and holds the licences required to operate in India. Ask us about our certification when you book a site visit."}}, {"@type": "Question", "name": "Do you provide security for housing societies?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We supply gate, lobby and night-round guards, with visitor entry registers and a supervisor for the society committee to call."}}, {"@type": "Question", "name": "Do you provide armed guards, bodyguards, cash vans and trained dogs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Armed guards and cash vans are provided only with the licences and permissions the law requires. We explain what applies to your site during the site visit."}}, {"@type": "Question", "name": "Do you provide event security and bouncers in Mumbai?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We handle entry control, crowd management and VIP movement for weddings, concerts, launches and corporate events. Tell us the date, venue and expected crowd."}}, {"@type": "Question", "name": "What happens if a guard is absent?", "acceptedAnswer": {"@type": "Answer", "text": "Our control room arranges a replacement immediately."}}, {"@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "Our head office is in Mumbai. We provide security services in Maharashtra, Madhya Pradesh, Rajasthan, Uttar Pradesh, Karnataka, Delhi, Haryana, Punjab and Gujarat as of now"}}, {"@type": "Question", "name": "Can I see your client list?", "acceptedAnswer": {"@type": "Answer", "text": "We keep it private for security and privacy of our clients"}}, {"@type": "Question", "name": "Can you also install CCTV and alarms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We install cameras and alarms and link them to guards on site and to our control room."}}, {"@type": "Question", "name": "How fast can guards start at my site?", "acceptedAnswer": {"@type": "Answer", "text": "Within 2 to 7 business days after the quote is approved. Urgent event cover may be possible sooner."}}]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Tiger Security Services", "url": "https://www.tigersecurityservices.in/"}]</script></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v10H6zM8 11V8a4 4 0 018 0v3"/></symbol>
+  </defs>
+</svg>
+
+<div class="top-util"><div class="wrap">
+  <div class="grp"><span>Tel <a href="tel:+912229251303">022 2925 1303</a></span><span>Mobile <a href="tel:+919870700860">+91 98707 00860</a></span></div>
+  <div class="grp"><span>Control room open 24 hours</span><span><a href="mailto:tigergroupcompany@gmail.com">tigergroupcompany@gmail.com</a></span></div>
+</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Tiger Security Services home">
+      <span class="mk" role="img" aria-label="Tiger Security Services logo"></span>
+      <div><b>Tiger<sup class="tm">®</sup> Security Services</b><span>Mumbai, since 1985</span></div>
+    </a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><button type="button" aria-haspopup="true">Services</button>
+          <div class="dd"><a href="#services">Guarding</a><a href="#services">Events and protection</a><a href="#services">Armed and specialist</a><a href="#services">Technology</a><a href="#services">Advisory and support</a></div></li>
+        <li><a href="#sectors">Sectors</a></li>
+        <li><a href="#operations">Control room</a></li>
+        <li><a href="#network">Pan-India</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#careers">Careers</a></li>
+      </ul>
+    </nav>
+    <button class="btn pri enq" type="button">Book a site visit</button>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="ph">
+    <img class="phbg" src="images/hero.jpg" width="1920" height="758" alt="Tiger Security Services guards, a guard dog and a cash van at a gated site at sunset" fetchpriority="high">
+    <div class="wrap phc">
+      <div class="phtext">
+        <h1>Security guard agency</h1>
+        <p class="sub">Guarding sites across India since 1985.</p>
+        <p class="lead">Tiger<sup class="tm">®</sup> Security Services supplies trained security guards to offices, housing societies, factories, hospitals, malls and events in Mumbai and across India, backed by a control room that answers at any hour.</p>
+        <div class="ctas">
+          <button class="btn pri enq" type="button">Book a free site visit</button>
+          <a class="btn ghost" href="#services">See our services</a>
+          <span class="tel">or call <a href="tel:+912229251303">022 2925 1303</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WATCH -->
+  <section class="stone" id="watch" style="padding-block:56px">
+    <div class="wrap watch">
+      <div>
+        <h2 class="sec">Always on watch</h2>
+        <p class="lead" style="margin-top:16px">Three 8-hour shifts cover every hour of the day. The dial shows the shift running right now, in Indian time.</p>
+      </div>
+      <div>
+        <div class="dialbox">
+          <svg class="dial" id="dial" viewBox="-20 -20 440 440" role="img" aria-label="Twenty-four hour watch dial showing three eight-hour shifts and the current time in India"></svg>
+        </div>
+        <ul class="lg" aria-label="Shift timings"><li data-k="A">Shift A, 06:00 to 14:00</li><li data-k="B">Shift B, 14:00 to 22:00</li><li data-k="C">Shift C, 22:00 to 06:00</li></ul>
+        <p class="dialcap">Three 8-hour watches around the clock. The control room is awake in every one of them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <div class="creds"><div class="wrap">
+    <div class="cred"><b>1985</b><span>Year we started</span></div>
+    <div class="cred"><b><span data-years style="display:inline;margin:0;font-size:inherit;color:inherit">41</span></b><span>Years guarding sites</span></div>
+    <div class="cred"><b>9</b><span>States served</span></div>
+    <div class="cred"><b>ISO 9001</b><span>Certified agency, licensed to operate in India</span></div>
+  </div></div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about">
+      <h2 class="sec">Guarding Mumbai's sites since 1985</h2>
+      <div class="body">
+        <p>Tiger<sup class="tm">®</sup> Security Services is a security guard agency with its head office in Mumbai. We supply trained guards, supervisors and event staff to offices, housing societies, factories, warehouses, hospitals, malls and hotels in Mumbai and across India.</p>
+        <p>Each guard is briefed on a written post order and checked by a supervisor and our control room. You get one point of contact for rosters, replacements and reports. [Add details of guard training and verification.]</p>
+        <p>We are ISO 9001 certified and hold the licences required to operate in India.</p>
+      </div>
+    </div>
+        <div class="wrap pfig">
+      <figure><img src="images/parade.jpg" width="1400" height="878" loading="lazy" alt="Tiger Security Services guards and trained dogs lined up on parade with the Indian flag and the Tiger flag"><figcaption>Morning parade: guards and the dog squad, ready for deployment.</figcaption></figure>
+    </div>
+    <div class="wrap note-wrap">
+      <div class="fnote">
+        <div class="fside">
+          <span class="mk big" role="img" aria-label="Tiger Security Services logo"></span>
+          <h2 class="sec">A note from the founder</h2>
+        </div>
+        <div class="ftext">
+          <p class="open">At Tiger<sup class="tm">®</sup> Security Services, our journey began with a simple belief: security is not merely a service; it is a responsibility built on trust, discipline and commitment.</p>
+          <p>We started Tiger with the vision of creating a security organisation that stands for strength, integrity and unwavering vigilance. Inspired by the tiger's courage, confidence and commanding presence, we strive to bring those very qualities into everything we do.</p>
+          <p>To every client who places their trust in us, we make a promise: to protect what matters, remain vigilant when it matters most, and deliver our responsibilities with professionalism, dedication and accountability.</p>
+          <p>For us, every assignment is a commitment, every client is a responsibility, and every day is an opportunity to earn your trust.</p>
+          <p class="close">We don't just provide security. We stand guard over your peace of mind.</p>
+          <div class="sign">
+            <b>RK Dubey</b>
+            <span>Director, Tiger<sup class="tm">®</sup> Security Services</span>
+            <em>Born to Reign. Built to Protect.</em>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="wrap included">
+      <div>
+        <h2 class="sec">Why security services matter</h2>
+        <p class="lead" style="margin-top:16px">Most losses on a site start with a small gap that nobody was watching.</p>
+      </div>
+      <ul class="inc why">
+        <li><b>Deterrence</b><span>A uniformed guard at the gate makes theft, trespass and vandalism harder to attempt.</span></li>
+        <li><b>Control of who enters</b><span>Visitor logs and ID checks keep strangers out of offices, societies and factories.</span></li>
+        <li><b>Fast response</b><span>A trained guard acts on fire, medical emergencies and disputes while help is on the way.</span></li>
+        <li><b>Safety of people</b><span>Residents, staff and customers feel safer when someone is responsible for the premises.</span></li>
+        <li><b>Protection of assets</b><span>Stock, cash, vehicles and equipment stay accounted for through every shift.</span></li>
+        <li><b>Records and compliance</b><span>Duty registers and reports give you evidence for insurers, auditors and the police.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="stone">
+    <div class="wrap">
+      <div class="shead"><h2 class="sec">Our services</h2><p>Choose one service or combine several. Every site gets a written post order and a named supervisor.</p></div>
+      <div>
+        <div class="group"><h3>Guarding<small>Guards on post, in shifts that suit the site.</small></h3>
+          <ul class="items">
+            <li><a href="#contact"><b>Manned guarding</b><span>Gate, reception and floor guards in 8 or 12 hour shifts.</span></a></li>
+            <li><a href="#contact"><b>Corporate and office security</b><span>Visitor logging and access control for towers and business parks.</span></a></li>
+            <li><a href="#contact"><b>Residential society security</b><span>Gate, lobby and night-round guards, with visitor entry registers.</span></a></li>
+            <li><a href="#contact"><b>Industrial and warehouse security</b><span>Perimeter, material gate and vehicle checks for plants and godowns.</span></a></li>
+          </ul></div>
+        <div class="group"><h3>Events and protection<small>Short-notice and one-off cover.</small></h3>
+          <ul class="items">
+            <li><a href="#contact"><b>Event security and bouncers</b><span>Entry control and crowd management for weddings, concerts and launches.</span></a></li>
+            <li><a href="#contact"><b>Patrol and response</b><span>Mobile night patrols and supervisor rounds that report to the control room.</span></a></li>
+          </ul></div>
+        <div class="group"><h3>Armed and specialist<small>For high-value sites, cash and people at risk.</small></h3>
+          <ul class="items">
+            <li><a href="#contact"><b>Bodyguards</b><span>Trained close-protection personnel for individuals, families and executives.</span></a></li>
+            <li><a href="#contact"><b>Armed guards</b><span>Licensed gunmen for sites that need armed cover, where the law and the site allow it.</span></a></li>
+            <li><a href="#contact"><b>Cash vans</b><span>Escorted vans to move cash and valuables between branches, ATMs and banks.</span></a></li>
+            <li><a href="#contact"><b>Trained dogs</b><span>Guard dogs with handlers for night patrol and perimeter cover.</span></a></li>
+          </ul></div>
+        <div class="group"><h3>Technology<small>Equipment that supports the guards on site.</small></h3>
+          <ul class="items">
+            <li><a href="#contact"><b>CCTV and surveillance</b><span>Camera installation with monitoring linked to the guards on site.</span></a></li>
+            <li><a href="#contact"><b>Alarm and access control</b><span>Intrusion alarms, door controllers and biometric entry.</span></a></li>
+            <li><a href="#contact"><b>Control room monitoring</b><span>A 24 hour phone line for incidents, shift changes and client queries.</span></a></li>
+          </ul></div>
+        <div class="group"><h3>Advisory and support<small>Before and beside the guards.</small></h3>
+          <ul class="items">
+            <li><a href="#contact"><b>Security audit</b><span>A site risk survey with a written report and recommendations.</span></a></li>
+            <li><a href="#contact"><b>Facility staffing</b><span>Housekeeping and support staff alongside security.</span></a></li>
+          </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTORS -->
+  <section id="sectors">
+    <div class="wrap">
+      <div class="shead"><h2 class="sec">Sites we protect</h2><p>Every kind of site loses security in a different place. Our guards are briefed on where.</p></div>
+      <div class="sectors">
+        <div class="sector"><h3>Corporate offices</h3><p>Tailgating at turnstiles and visitors who are not logged after hours.</p></div>
+        <div class="sector"><h3>Housing societies</h3><p>Unverified visitors, delivery and domestic help entry, and night-time access.</p></div>
+        <div class="sector"><h3>Factories and plants</h3><p>Material leaving without a gate pass and gaps at shift change.</p></div>
+        <div class="sector"><h3>Warehouses and logistics</h3><p>Vehicle and driver checks, and stock movement at the gate.</p></div>
+        <div class="sector"><h3>Hospitals</h3><p>Crowding at emergency entry and access to restricted wards.</p></div>
+        <div class="sector"><h3>Malls and retail</h3><p>Shoplifting, crowd flow and parking.</p></div>
+        <div class="sector"><h3>Hotels</h3><p>Guest privacy, lobby access and banquet crowds.</p></div>
+        <div class="sector"><h3>Schools and colleges</h3><p>Gate control at pick-up time and campus visitors.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INCLUDED -->
+  <section id="included" class="stone">
+    <div class="wrap included">
+      <div>
+        <h2 class="sec">What every post includes</h2>
+        <p class="lead" style="margin-top:16px">Whatever the size of the site, these come as standard.</p>
+      </div>
+      <ul class="inc">
+        <li><b>Written post order</b><span>Duties, timings and who to call, agreed before the first shift.</span></li>
+        <li><b>Uniformed guards with ID cards</b><span>Every guard is easy to recognise and accountable on site.</span></li>
+        <li><b>Duty register and visitor log</b><span>A record of who came, who left and what happened.</span></li>
+        <li><b>Supervisor visits</b><span>A supervisor checks the post during every shift.</span></li>
+        <li><b>Replacement cover</b><span>If a guard is absent, the control room sends a replacement.</span></li>
+        <li><b>Daily report</b><span>A short report to you after every shift.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTROL ROOM -->
+  <section id="operations" class="ink">
+    <div class="wrap">
+      <div class="shead"><h2 class="sec">A control room that stays awake</h2><p>One desk knows every post and every shift. Clients can call it at any hour.</p></div>
+            <figure class="crfig"><img src="images/control-room.jpg" width="1400" height="878" loading="lazy" alt="Tiger Security Services control room operators watching a wall of camera screens"><figcaption>Our control room desk: operators, radios and a wall of site cameras.</figcaption></figure>
+      <dl class="opsgrid">
+        <div><dt>Live camera watch</dt><dd>Operators watch feeds as they happen </dd></div>
+        <div><dt>One control desk</dt><dd>A single desk that knows where every guard is posted.</dd></div>
+        <div><dt>Off-site alarm watch</dt><dd>Alarms answered from our office at any hour.</dd></div>
+        <div><dt>Daily site reports</dt><dd>A short report to the client after every shift.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="videos" class="stone">
+    <div class="wrap">
+      <div class="shead"><h2 class="sec">Tiger at work</h2><p>Parades, training, events, cash movement and gates, as our teams work every day.</p></div>
+      <div class="gal">
+        <figure><img src="images/parade.jpg" width="1400" height="878" loading="lazy" alt="Guards and trained dogs on parade"><figcaption><b>Parade and dog squad</b><span>Guards and trained dogs on parade.</span></figcaption></figure>
+        <figure><img src="images/training.jpg" width="1400" height="878" loading="lazy" alt="Guards in a training session with an instructor"><figcaption><b>Guard training</b><span>Drill, briefing and equipment handling.</span></figcaption></figure>
+        <figure><img src="images/bodyguard.jpg" width="1400" height="878" loading="lazy" alt="Tiger bodyguards in suits shielding a guest through a crowd"><figcaption><b>Bodyguards at an event</b><span>Close protection through a crowd at a hotel entrance.</span></figcaption></figure>
+        <figure><img src="images/cash-van.jpg" width="1400" height="878" loading="lazy" alt="Guards loading a cash box into an armoured Tiger cash van"><figcaption><b>Cash van and escort</b><span>Secure cash transfer at a bank branch.</span></figcaption></figure>
+        <figure><img src="images/facility-attendant.jpg" width="1400" height="878" loading="lazy" alt="Facility attendant holding a clipboard at a lobby reception"><figcaption><b>Lobby and reception</b><span>A facility attendant at a corporate reception.</span></figcaption></figure>
+        <figure><img src="images/women-guards.jpg" width="1400" height="878" loading="lazy" alt="Two women guards checking visitors at an office gate"><figcaption><b>Gate and entry checks</b><span>Women guards screening visitors at an office gate.</span></figcaption></figure>
+        <figure><img src="images/mall-guard.jpg" width="1400" height="878" loading="lazy" alt="Uniformed guard walking through a mall and office complex"><figcaption><b>Mall and campus patrol</b><span>On foot through a retail and office complex.</span></figcaption></figure>
+        <figure><img src="images/factory-gate.jpg" width="1400" height="878" loading="lazy" alt="Guard with a radio at a factory gate and guard cabin"><figcaption><b>Factory and site gate</b><span>Gate control and radio contact at an industrial site.</span></figcaption></figure>
+        </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="shead"><h2 class="sec">How a site goes live</h2><p>You set the number of guards. We keep suggesting how to make the site safer.</p></div>
+      <ol class="steps">
+        <li><span class="n">1</span><h3>Site survey</h3><p>We walk the premises, count the entry points and note where the risk sits.</p></li>
+        <li><span class="n">2</span><h3>Written post order</h3><p>Duties, timings and escalation contacts are agreed in writing before anyone is posted.</p></li>
+        <li><span class="n">3</span><h3>Guards posted as you request</h3><p>You tell us how many guards you need and in which shifts. We post exactly that, briefed on your post order.</p></li>
+        <li><span class="n">4</span><h3>Supervision</h3><p>Supervisor visits and control room check calls run through every shift.</p></li>
+        <li><span class="n">5</span><h3>Suggestions to improve security</h3><p>Where we see a gap, we suggest a change, such as an extra guard, a camera or a new gate routine. You decide what to adopt.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- NETWORK -->
+  <section id="network" class="stone">
+    <div class="wrap net">
+      <div>
+        <h2 class="sec">Security services across India</h2>
+        <p class="lead">Head office in Mumbai. Guards deployed across India and managed from one control room.</p>
+        <ul class="statelist">
+          <li>Maharashtra</li><li>Madhya Pradesh</li><li>Rajasthan</li><li>Uttar Pradesh</li><li>Karnataka</li><li>Delhi</li><li>Haryana</li><li>Punjab</li><li>Gujarat</li>
+        </ul>
+        <div class="hqcard">
+          <h3>Head office, Mumbai</h3>
+          <p>Plot No. 92, Union Compound, Marol Maroshi Road, Marol, Andheri (East), Mumbai 400 059</p>
+          <p style="margin-top:8px"><a href="tel:+912229251303">022 2925 1303</a> and <a href="tel:+919870700860">+91 98707 00860</a></p>
+        </div>
+        <p class="areas">In Mumbai we guard sites in South Mumbai, Bandra Kurla Complex, Andheri, Powai, Goregaon, Malad, Kandivali, Borivali, Mulund, Thane, Navi Mumbai and Vasai-Virar.</p>
+      </div>
+      <div>
+        <svg class="tilemap" id="tilemap" viewBox="0 0 520 366" role="img" aria-label="Tile map of India. Highlighted tiles are the nine states we serve. Maharashtra holds our head office."></svg>
+        <ul class="maplg"><li><i style="background:#8c1520"></i>States we operate in</li><li><i style="background:#ece6e2;border:1px solid #d3cbc7"></i>Other states and union territories</li></ul>
+        <p class="note" style="text-align:center">Schematic tile map of India. Not a survey map and not to scale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS PRIVATE -->
+  <section id="clients">
+    <div class="wrap priv">
+      <div>
+        <h2 class="sec">Our client list is confidential</h2>
+        <p class="strong">A security company that publishes its client list also publishes where its guards are posted.</p>
+        <p class="why">We keep the names of the sites we guard private, so nobody can use our client list to plan around a shift change or a weak gate.</p>
+        <p class="why">You can still check us out. After a site visit we arrange reference calls with clients in your own sector, under a confidentiality agreement.</p>
+        <div class="ctas"><button class="btn pri enq" type="button">Request client references</button></div>
+      </div>
+      <div class="reg" role="img" aria-label="Illustration of a client register with every client name blacked out">
+        <div class="stamp">Confidential</div>
+        <h3>Client register</h3>
+        <ol>
+          <li><span>Bank and financial services</span><i style="width:150px"></i></li>
+          <li><span>Corporate offices</span><i style="width:118px"></i></li>
+          <li><span>Hospitals</span><i style="width:136px"></i></li>
+          <li><span>Housing societies</span><i style="width:100px"></i></li>
+          <li><span>Factories and warehouses</span><i style="width:144px"></i></li>
+          <li><span>Hotels and malls</span><i style="width:124px"></i></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="side">
+        <h2 class="sec">Security guard services in Mumbai: your questions</h2>
+        <p>Cannot find your answer? Ask us and we will reply the same day.</p>
+        <button class="btn enq" type="button">Ask a question</button>
+      </div>
+      <div>
+        <details><summary>How do I hire security guards in Mumbai?</summary><p>Send an enquiry or call us. We visit the site, agree the number of guards, shifts and duties, send a written quote, and start deployment once you approve. </p></details>
+        <details><summary>How long has Tiger<sup class="tm">®</sup> Security Services been in business?</summary><p>Tiger<sup class="tm">®</sup> Security Services has served clients in Mumbai since 1985.</p></details>
+        <details><summary>How much does a security guard cost in Mumbai?</summary><p>The price depends on the number of guards, workflow, supervision, weekly offs and statutory costs such as wages, PF and ESIC. We give a written quote after a site visit so there are no surprises.</p></details>
+        <details><summary>Why do I need a security service?</summary><p>A trained guard deters theft, controls who enters, responds to emergencies and keeps records that protect you with insurers and the police.</p></details>
+        <details><summary>Is Tiger<sup class="tm">®</sup> Security Services certified and licensed?</summary><p>Yes. Tiger<sup class="tm">®</sup> Security Services is ISO 9001 certified and holds the licences required to operate in India. Ask us about our certification when you book a site visit.</p></details>
+        <details><summary>Do you provide security for housing societies?</summary><p>Yes. We supply gate, lobby and night-round guards, with visitor entry registers and a supervisor for the society committee to call.</p></details>
+        <details><summary>Do you provide armed guards, bodyguards, cash vans and trained dogs?</summary><p>Yes.  Armed guards and cash vans are provided only with the licences and permissions the law requires. We explain what applies to your site during the site visit.</p></details>
+        <details><summary>Do you provide event security and bouncers in Mumbai?</summary><p>Yes. We handle entry control, crowd management and VIP movement for weddings, concerts, launches and corporate events. Tell us the date, venue and expected crowd.</p></details>
+        <details><summary>What happens if a guard is absent?</summary><p>Our control room arranges a replacement immediately.</p></details>
+        <details><summary>Which areas do you cover?</summary><p>Our head office is in Mumbai. We provide security services in Maharashtra, Madhya Pradesh, Rajasthan, Uttar Pradesh, Karnataka, Delhi, Haryana, Punjab and Gujarat as of now </p></details>
+        <details><summary>Can I see your client list?</summary><p>We keep it private for security and privacy of our clients </p></details>
+        <details><summary>Can you also install CCTV and alarms?</summary><p>Yes. We install cameras and alarms and link them to guards on site and to our control room.</p></details>
+        <details><summary>How fast can guards start at my site?</summary><p>Within 2 to 7 business days after the quote is approved. Urgent event cover may be possible sooner.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREERS -->
+  <section id="careers" class="stone" style="padding-block:64px">
+    <div class="wrap careers">
+      <div><h2 class="sec">Work with Tiger</h2><p>We hire guards, supervisors and control room staff. Training and uniforms are provided. Pay and benefits as per your qualification and experience.</p></div>
+      <button class="btn pri enq" type="button">Apply now</button>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="original" style="padding-block:64px">
+    <div class="wrap brand">
+      <span class="mk big" role="img" aria-label="Tiger Security Services emblem"></span>
+      <div>
+        <h2 class="sec">The original Tiger<sup class="tm">®</sup> Security Services</h2>
+        <p>The name Tiger<sup class="tm">®</sup> Security Services and the tiger emblem are registered under the Copyright Act, 1957. This is the original Tiger<sup class="tm">®</sup> Security Services, serving Mumbai since 1985. We are not connected with any other business that uses a similar name or logo.</p>
+        <p>Not sure who you are dealing with? Call 022 2925 1303 or email tigergroupcompany@gmail.com and we will confirm.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGENT -->
+  <section class="urgent ink" style="padding-block:60px">
+    <div class="wrap urgent-in">
+      <div><h2 class="sec">Need guards at short notice?</h2><p>Call the control room. It is open 24 hours.</p></div>
+      <div class="ctas"><a class="btn gold" href="tel:+919870700860">Call +91 98707 00860</a><a class="btn onink" href="tel:+912229251303">022 2925 1303</a></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2 class="sec">Talk to our control room</h2>
+        <div class="cdet">
+          <div><h3>Telephone</h3><a class="big" href="tel:+912229251303">022 2925 1303</a><a class="big" href="tel:+919870700860">+91 98707 00860</a></div>
+          <div><h3>Head office</h3><p>Plot No. 92, Union Compound,<br>Marol Maroshi Road, Marol,<br>Andheri (East), Mumbai 400 059</p></div>
+          <div><h3>Email</h3><p><a href="mailto:tigergroupcompany@gmail.com">tigergroupcompany@gmail.com</a></p></div>
+          <div><h3>Hours</h3><p>Office: Monday to Saturday, [10:00 to 18:00]. Control room: open 24 hours.</p></div>
+        </div>
+      </div>
+      <div>
+        <h2 class="sec" style="font-size:clamp(26px,3vw,36px);margin-bottom:8px">Request a site visit</h2>
+        <p class="lead" style="font-size:16px;margin-bottom:24px">Tell us about the site. We call back to arrange a visit and a written quote.</p>
+        <form id="enq2">
+          <div class="two">
+            <label for="cn">Name<input id="cn" autocomplete="name" required></label>
+            <label for="cp">Mobile<input id="cp" type="tel" autocomplete="tel" required></label>
+          </div>
+          <div class="two">
+            <label for="ct">Site type<select id="ct"><option>Office or corporate</option><option>Housing society</option><option>Factory or warehouse</option><option>Hospital or school</option><option>Event</option><option>Other</option></select></label>
+            <label for="cg">Guards needed<input id="cg" type="number" min="1" placeholder="For example 4"></label>
+          </div>
+          <label for="cm">Site location and notes<textarea id="cm" placeholder="City, shifts needed (8 or 12 hours), start date"></textarea></label>
+          <div><button class="btn pri" type="submit">Send request</button></div>
+          <p class="thanks" id="ok2" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap fcols">
+    <div>
+      <div class="fbrand"><span class="mk" role="img" aria-label="Tiger Security Services logo"></span><b>Tiger<sup class="tm">®</sup> Security<br>Services</b></div>
+      <p>Security guard agency in Mumbai, serving clients across India since 1985.</p>
+      <p style="margin-top:14px;font-family:var(--f-display);font-size:19px;color:var(--gold-l)">Born to Reign. Built to Protect.</p>
+    </div>
+    <div><h4>Company</h4><a href="#about">About</a><a href="#process">How a site goes live</a><a href="#network">Pan-India</a><a href="#careers">Careers</a></div>
+    <div><h4>Services</h4><a href="#services">Manned guarding</a><a href="#services">Armed guards and bodyguards</a><a href="#services">Cash vans</a><a href="#services">Trained dogs</a><a href="#services">CCTV and alarms</a></div>
+    <div><h4>Head office</h4><p>Plot No. 92, Union Compound,<br>Marol Maroshi Road, Marol,<br>Andheri (East), Mumbai 400 059</p><p>022 2925 1303<br>+91 98707 00860</p><p><a href="mailto:tigergroupcompany@gmail.com">tigergroupcompany@gmail.com</a></p></div>
+  </div>
+  <div class="legal"><div class="wrap"><span>© 2026 Tiger<sup class="tm">®</sup> Security Services. Original since 1985.</span><span>ISO 9001 certified</span></div></div>
+</footer>
+
+<div class="dock">
+  <a class="btn call" href="tel:+919870700860">Call now</a>
+  <a class="btn wa" href="https://wa.me/919870700860" target="_blank" rel="noopener">WhatsApp</a>
+  <button class="btn enq" type="button">Enquire</button>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <button class="x" id="close" type="button" aria-label="Close">×</button>
+    <h2 id="mt">Book a site visit</h2>
+    <p class="s">Tell us about your site and we will call you back.</p>
+    <form id="enq">
+      <div class="two">
+        <label for="n">Name<input id="n" autocomplete="name" required></label>
+        <label for="p">Mobile<input id="p" type="tel" autocomplete="tel" placeholder="+91" required></label>
+      </div>
+      <label for="e">Email<input id="e" type="email" autocomplete="email"></label>
+      <div class="two">
+        <label for="t">Service<select id="t"><option>Manned guarding</option><option>Armed guards</option><option>Bodyguard</option><option>Cash van</option><option>Trained dogs</option><option>Event security</option><option>CCTV and alarms</option><option>Security audit</option><option>Other</option></select></label>
+        <label for="c">State<select id="c"><option>Maharashtra</option><option>Madhya Pradesh</option><option>Rajasthan</option><option>Uttar Pradesh</option><option>Karnataka</option><option>Delhi</option><option>Haryana</option><option>Punjab</option><option>Gujarat</option><option>Other</option></select></label>
+      </div>
+      <label for="m">Notes<textarea id="m" placeholder="Site type, number of guards, start date"></textarea></label>
+      <div><button class="btn pri" type="submit">Send request</button></div>
+      <p class="thanks" id="ok" role="status"></p>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var NS='http://www.w3.org/2000/svg';
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+/* menu */
+var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+
+/* modal */
+var modal=document.getElementById('modal'),ok=document.getElementById('ok');
+function openM(){modal.hidden=false;ok.textContent='';document.getElementById('n').focus()}
+function closeM(){modal.hidden=true}
+document.querySelectorAll('.enq').forEach(function(b){b.addEventListener('click',openM)});
+document.getElementById('close').addEventListener('click',closeM);
+modal.addEventListener('click',function(e){if(e.target===modal)closeM()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeM()});
+var note='Layout only. Sending will be connected when the site goes live.';
+document.getElementById('enq').addEventListener('submit',function(e){e.preventDefault();ok.textContent=note});
+document.getElementById('enq2').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok2').textContent=note});
+
+/* IST clock */
+var fmt;try{fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})}catch(e){fmt=null}
+function ist(){
+  var d=new Date(),h=d.getHours(),m=d.getMinutes(),s=d.getSeconds(),y=d.getFullYear();
+  if(fmt){var o={};fmt.formatToParts(d).forEach(function(p){o[p.type]=p.value});h=+o.hour%24;m=+o.minute;s=+o.second;y=+o.year}
+  return {h:h,m:m,s:s,y:y};
+}
+document.querySelectorAll('[data-years]').forEach(function(n){n.textContent=ist().y-1985});
+
+/* watch dial */
+var dial=document.getElementById('dial'),C=200;
+function pt(r,deg){var a=(deg-90)*Math.PI/180;return (C+r*Math.cos(a)).toFixed(2)+','+(C+r*Math.sin(a)).toFixed(2)}
+function sector(r1,r2,d1,d2){return 'M'+pt(r2,d1)+' A'+r2+' '+r2+' 0 0 1 '+pt(r2,d2)+' L'+pt(r1,d2)+' A'+r1+' '+r1+' 0 0 0 '+pt(r1,d1)+' Z'}
+el('circle',{cx:C,cy:C,r:112,fill:'#ffffff',stroke:'#e3dedb'},dial);
+var shifts=[{k:'A',s:6,e:14},{k:'B',s:14,e:22},{k:'C',s:22,e:30}],paths={},lab={},times={};
+shifts.forEach(function(x){
+  var d1=x.s*15+1.3,d2=x.e*15-1.3,mid=((x.s+x.e)/2)*15;
+  paths[x.k]=el('path',{d:sector(138,168,d1,d2),'class':'sh'},dial);
+  var p=pt(153,mid).split(',');
+  lab[x.k]=el('text',{x:p[0],y:+p[1]+5,'text-anchor':'middle','class':'sl'},dial);lab[x.k].textContent=x.k;
+});
+for(var i=0;i<24;i++){
+  var big=i%3===0,a=pt(big?174:176,i*15).split(','),b=pt(182,i*15).split(',');
+  el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:big?'#1d1517':'#b9b1ad','stroke-width':big?2:1.2},dial);
+}
+[0,6,12,18].forEach(function(h){var p=pt(197,h*15).split(',');var t=el('text',{x:p[0],y:+p[1]+5,'text-anchor':'middle','class':'t-hr'},dial);t.textContent=(h<10?'0':'')+h});
+var hand=el('g',{},dial);
+el('line',{x1:C,y1:C-114,x2:C,y2:C-176,stroke:'#b58a2b','stroke-width':2.5,'stroke-linecap':'round'},hand);
+el('circle',{cx:C,cy:C-176,r:7,fill:'#b58a2b',stroke:'#ffffff','stroke-width':3},hand);
+var tt=el('text',{x:C,y:C+4,'text-anchor':'middle','class':'t-time'},dial);
+var ts=el('text',{x:C,y:C+28,'text-anchor':'middle','class':'t-small'},dial);ts.textContent='India time, control room on watch';
+var tsh=el('text',{x:C,y:C+52,'text-anchor':'middle','class':'t-shift'},dial);
+function tick(){
+  var t=ist(),dec=t.h+t.m/60+t.s/3600;
+  hand.setAttribute('transform','rotate('+(dec*15).toFixed(2)+' '+C+' '+C+')');
+  tt.textContent=(t.h<10?'0':'')+t.h+':'+(t.m<10?'0':'')+t.m;
+  var cur=(t.h>=6&&t.h<14)?'A':(t.h>=14&&t.h<22)?'B':'C';
+  shifts.forEach(function(x){
+    var on=x.k===cur;
+    paths[x.k].setAttribute('class','sh'+(on?' on':''));
+    lab[x.k].setAttribute('class','sl'+(on?' on':''));
+  });
+  document.querySelectorAll('.lg li').forEach(function(li){li.classList.toggle('on',li.dataset.k===cur)});
+  var cs=shifts.filter(function(x){return x.k===cur})[0];
+  tsh.textContent='Shift '+cur+' is on watch';
+}
+tick();setInterval(tick,1000);
+
+/* tile map of India */
+var tm=document.getElementById('tilemap'),S=46,G=6,P=S+G;
+var served=[['PB','Punjab',3,1],['HR','Haryana',3,2],['DL','Delhi',4,2],['UP','Uttar Pradesh',5,2],['RJ','Rajasthan',3,3],['MP','Madhya Pradesh',4,3],['GJ','Gujarat',2,4],['MH','Maharashtra',3,4],['KA','Karnataka',3,5]];
+var faint=[[3,0,'JK'],[4,0,'LA'],[4,1,'HP'],[5,1,'UK'],[6,2,'BR'],[7,1,'SK'],[8,2,'AS'],[9,2,'AR'],[8,3,'ML'],[9,3,'NL'],[8,4,'TR'],[9,4,'MN'],[5,3,'CG'],[6,3,'JH'],[7,3,'WB'],[4,4,'TG'],[5,4,'OD'],[4,5,'AP'],[2,5,'GA'],[3,6,'KL'],[4,6,'TN']];
+faint.forEach(function(f){el('rect',{x:f[0]*P+4,y:f[1]*P+4,width:S,height:S,rx:3,fill:'#ece6e2'},tm);var t=el('text',{x:f[0]*P+4+S/2,y:f[1]*P+4+S/2+4,'text-anchor':'middle','font-size':11.5,fill:'#7d7370'},tm);t.textContent=f[2]});
+served.forEach(function(s){
+  var g=el('g',{},tm),x=s[2]*P+4,y=s[3]*P+4,hq=s[0]==='MH';
+  var ti=el('title',{},g);ti.textContent=s[1]+(hq?' (head office)':'');
+  el('rect',{x:x,y:y,width:S,height:S,rx:3,fill:'#8c1520',stroke:hq?'#dcb862':'none','stroke-width':hq?3:0},g);
+  var t=el('text',{x:x+S/2,y:y+S/2+5,'text-anchor':'middle','font-size':14,'font-weight':600,fill:'#ffffff'},g);t.textContent=s[0];
+  if(hq){var h=el('text',{x:x+S-4,y:y+13,'text-anchor':'end','font-size':9.5,'font-weight':600,fill:'#dcb862'},g);h.textContent='HQ'}
+});
+
+/* video clips */
+var GOLD='#dcb862',DARK='#15100f',INK='rgba(255,255,255,.7)';
+function rnd(s){var x=Math.sin(s*127.1)*43758.5453;return x-Math.floor(x)}
+function pad(n){return n<10?'0'+n:''+n}
+function fnt(c,w){c.font=Math.round(w*.024)+'px Hanken Grotesk,sans-serif'}
+var draws={
+  patrol:function(c,w,h,t){
+    c.fillStyle=DARK;c.fillRect(0,0,w,h);
+    c.strokeStyle='rgba(255,255,255,.1)';c.lineWidth=1;
+    for(var x=0;x<w;x+=w/16){c.beginPath();c.moveTo(x,0);c.lineTo(x,h);c.stroke()}
+    for(var y=0;y<h;y+=h/9){c.beginPath();c.moveTo(0,y);c.lineTo(w,y);c.stroke()}
+    var pts=[[.12,.2],[.5,.2],[.88,.2],[.88,.78],[.5,.78],[.12,.78]];
+    c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=2;c.strokeRect(w*.08,h*.12,w*.84,h*.76);c.strokeRect(w*.38,h*.35,w*.24,h*.3);
+    var L=pts.length,u=((t*.12)%1)*L,i=Math.floor(u),f=u-i,a=pts[i],b=pts[(i+1)%L];
+    for(var k=0;k<L;k++){c.fillStyle=k<=i?GOLD:'rgba(255,255,255,.3)';c.beginPath();c.arc(pts[k][0]*w,pts[k][1]*h,w*.011,0,7);c.fill()}
+    var gx=(a[0]+(b[0]-a[0])*f)*w,gy=(a[1]+(b[1]-a[1])*f)*h;
+    c.fillStyle='#fff';c.beginPath();c.arc(gx,gy,w*.014,0,7);c.fill();
+    c.strokeStyle=GOLD;c.lineWidth=2;c.beginPath();c.arc(gx,gy,w*.026+Math.sin(t*5)*2,0,7);c.stroke();
+    c.fillStyle=INK;fnt(c,w);c.fillText('Sample patrol, checkpoint '+Math.min(i+1,L)+' of '+L,w*.04,h*.95);
+  },
+  radar:function(c,w,h,t){
+    c.fillStyle=DARK;c.fillRect(0,0,w,h);
+    var cx=w/2,cy=h/2,R=h*.42;
+    c.strokeStyle='rgba(255,255,255,.2)';c.lineWidth=1;
+    for(var r=1;r<=4;r++){c.beginPath();c.arc(cx,cy,R*r/4,0,7);c.stroke()}
+    c.beginPath();c.moveTo(cx-R,cy);c.lineTo(cx+R,cy);c.moveTo(cx,cy-R);c.lineTo(cx,cy+R);c.stroke();
+    var ang=t*1.6,g=c.createConicGradient?c.createConicGradient(ang-1.2,cx,cy):null;
+    if(g){g.addColorStop(0,'rgba(220,184,98,0)');g.addColorStop(.19,'rgba(220,184,98,.5)');g.addColorStop(.2,'rgba(220,184,98,0)');c.fillStyle=g;c.beginPath();c.arc(cx,cy,R,0,7);c.fill()}
+    c.strokeStyle=GOLD;c.lineWidth=2;c.beginPath();c.moveTo(cx,cy);c.lineTo(cx+Math.cos(ang)*R,cy+Math.sin(ang)*R);c.stroke();
+    for(var k=0;k<9;k++){var ba=rnd(k+1)*6.283,br=R*(.25+rnd(k+20)*.7),bx=cx+Math.cos(ba)*br,by=cy+Math.sin(ba)*br,d=((ang-ba)%6.283+6.283)%6.283,al=Math.max(0,1-d/3);
+      c.fillStyle='rgba(255,255,255,'+al+')';c.beginPath();c.arc(bx,by,w*.012,0,7);c.fill()}
+    c.fillStyle=INK;fnt(c,w);c.fillText('Posts reporting 9 of 9',w*.04,h*.94);
+  },
+  crowd:function(c,w,h,t){
+    c.fillStyle=DARK;c.fillRect(0,0,w,h);
+    var gx=w*.58;
+    c.fillStyle='rgba(255,255,255,.1)';c.fillRect(gx-4,0,8,h*.36);c.fillRect(gx-4,h*.64,8,h*.36);
+    c.strokeStyle=GOLD;c.lineWidth=2;c.setLineDash([6,6]);c.beginPath();c.moveTo(gx,h*.36);c.lineTo(gx,h*.64);c.stroke();c.setLineDash([]);
+    var cnt=0;
+    for(var i=0;i<34;i++){
+      var sp=.05+rnd(i+3)*.05,x=((t*sp+rnd(i))%1.15)-.1,yb=.15+rnd(i+50)*.7,y=yb,px=x*w;
+      if(px>gx-w*.12&&px<gx+w*.02){y=yb+(.5-yb)*Math.min(1,(px-(gx-w*.12))/(w*.12))}
+      else if(px>=gx+w*.02){y=.5+(yb-.5)*Math.min(1,(px-gx)/(w*.18))*.6}
+      if(px>gx)cnt++;
+      c.fillStyle=px>gx?GOLD:'rgba(255,255,255,.72)';c.beginPath();c.arc(px,y*h,w*.0095,0,7);c.fill();
+    }
+    c.fillStyle=GOLD;c.fillRect(gx-w*.02,h*.34,w*.012,h*.04);c.fillRect(gx-w*.02,h*.62,w*.012,h*.04);
+    c.fillStyle=INK;fnt(c,w);c.fillText('Entry gate, checked in '+cnt,w*.04,h*.94);
+  },
+  drill:function(c,w,h,t){
+    c.fillStyle=DARK;c.fillRect(0,0,w,h);
+    c.fillStyle='rgba(255,255,255,.07)';c.fillRect(0,h*.78,w,h*.22);
+    var ph=(t*.5)%4,swing=Math.sin(t*2.4);
+    for(var r=0;r<3;r++)for(var k=0;k<8;k++){
+      var bx=w*(.14+k*.1),by=h*(.3+r*.17),arm=(ph<2?swing:0)*h*.025;
+      c.fillStyle='#8c1520';c.fillRect(bx-w*.009,by-h*.06,w*.018,h*.09);
+      c.fillStyle='rgba(255,255,255,.85)';c.beginPath();c.arc(bx,by-h*.085,w*.0085,0,7);c.fill();
+      c.strokeStyle='rgba(255,255,255,.75)';c.lineWidth=2;c.beginPath();c.moveTo(bx-w*.01,by-h*.045);c.lineTo(bx-w*.022,by-h*.02+arm);c.moveTo(bx+w*.01,by-h*.045);c.lineTo(bx+w*.022,by-h*.02-arm);c.stroke();
+    }
+    c.fillStyle=INK;fnt(c,w);c.fillText(ph<2?'Drill: march':'Drill: halt',w*.04,h*.94);
+  },
+  feed:function(c,w,h,t,e){
+    var s=e._seed||(e._seed=Math.random()*100),g=c.createLinearGradient(0,0,0,h);
+    g.addColorStop(0,'#241b1c');g.addColorStop(1,'#120d0d');c.fillStyle=g;c.fillRect(0,0,w,h);
+    c.fillStyle='rgba(255,255,255,.07)';c.fillRect(0,h*.62,w,h*.38);
+    for(var i=0;i<70;i++){c.fillStyle='rgba(255,255,255,'+(rnd(i+Math.floor(t*14)+s)*.06)+')';c.fillRect(rnd(i*3+Math.floor(t*14))*w,rnd(i*7+Math.floor(t*14))*h,3,2)}
+    for(var p=0;p<2;p++){
+      var x=((t*(.05+p*.03)+rnd(s+p)+p*.4)%1.3-.15)*w,y=h*(.5+p*.1),bw=w*.07,bh=h*.28;
+      c.strokeStyle=GOLD;c.lineWidth=1.5;c.strokeRect(x,y-bh,bw,bh);
+      c.fillStyle='rgba(255,255,255,.18)';c.fillRect(x+bw*.2,y-bh*.9,bw*.6,bh*.9);
+      c.fillStyle=GOLD;c.font=Math.round(w*.032)+'px Hanken Grotesk,sans-serif';c.fillText('Person',x,y-bh-4);
+    }
+    var d=new Date();
+    c.fillStyle='rgba(255,255,255,.85)';c.font='500 '+Math.round(w*.04)+'px Hanken Grotesk,sans-serif';
+    c.fillText(e.dataset.cam,w*.04,h*.1);
+    c.fillText(pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds()),w*.04,h*.95);
+    if(Math.floor(t*1.6)%2===0){c.fillStyle='#ff4d3d';c.beginPath();c.arc(w*.93,h*.08,w*.014,0,7);c.fill()}
+  }
+};
+var clips=[];
+document.querySelectorAll('.vid').forEach(function(e){
+  var cv=e.querySelector('canvas'),k=e.dataset.clip,btn=e.querySelector('.pp');
+  var o={el:e,cv:cv,cx:cv.getContext('2d'),fn:draws[k],play:!RM,vis:true,t:RM?3:Math.random()*5};
+  clips.push(o);
+  if(btn)btn.addEventListener('click',function(){o.play=!o.play;btn.innerHTML=o.play?'<svg viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg>':'<svg viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg>';if(!o.play)draw(o)});
+});
+function size(cv){var r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);cv.width=Math.max(2,Math.round(r.width*d));cv.height=Math.max(2,Math.round(r.height*d))}
+function draw(o){o.fn(o.cx,o.cv.width,o.cv.height,o.t,o.el)}
+function resizeAll(){clips.forEach(function(o){size(o.cv);draw(o)})}
+window.addEventListener('resize',resizeAll);
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){clips.forEach(function(o){if(o.el===e.target)o.vis=e.isIntersecting})})});clips.forEach(function(o){io.observe(o.el)})}
+var last=0;
+function loop(ts){var dt=Math.min((ts-last)/1000,.1);last=ts;clips.forEach(function(o){if(o.play&&o.vis){o.t+=dt;draw(o)}});requestAnimationFrame(loop)}
+resizeAll();setTimeout(resizeAll,300);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(resizeAll);
+requestAnimationFrame(function(ts){last=ts;loop(ts)});
+})();
+</script>
+
+
+</body></html>
