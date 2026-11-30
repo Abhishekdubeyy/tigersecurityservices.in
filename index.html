@@ -796,10 +796,24 @@ document.querySelectorAll('.enq').forEach(function(b){b.addEventListener('click'
 document.getElementById('close').addEventListener('click',closeM);
 modal.addEventListener('click',function(e){if(e.target===modal)closeM()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeM()});
-var note='Layout only. Sending will be connected when the site goes live.';
-document.getElementById('enq').addEventListener('submit',function(e){e.preventDefault();ok.textContent=note});
-document.getElementById('enq2').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok2').textContent=note});
 
+   
+/* enquiry forms: Web3Forms (free). Paste your access key below. Until then, requests open in WhatsApp. */
+var FORM_KEY='1b4cbdb0-35e4-4e88-9a78-a4f6c810246a';
+function sendForm(form,out,pairs){
+  var btn=form.querySelector('button[type=submit]'),lines=pairs.filter(function(p){return p[1]}).map(function(p){return p[0]+': '+p[1]}),msg='Enquiry from tigersecurityservices.in\n'+lines.join('\n');
+  if(FORM_KEY.indexOf('YOUR_')===0){window.open('https://wa.me/919870700860?text='+encodeURIComponent(msg),'_blank','noopener');out.textContent='Opening WhatsApp with your request. Press send there, or call 022 2925 1303.';return}
+  var body={access_key:FORM_KEY,subject:'New security enquiry from the website',from_name:'Tiger Security website'};
+  pairs.forEach(function(p){body[p[0]]=p[1]||'-'});
+  btn.disabled=true;out.textContent='Sending...';
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)})
+   .then(function(r){return r.json()}).then(function(j){if(j.success){out.textContent='Thank you. We have your request and will call you soon.';form.reset()}else{throw 0}})
+   .catch(function(){out.textContent='Could not send. Please call 022 2925 1303 or WhatsApp +91 98707 00860.'}).then(function(){btn.disabled=false})}
+function v(id){return document.getElementById(id).value.trim()}
+document.getElementById('enq').addEventListener('submit',function(e){e.preventDefault();sendForm(this,ok,[['Name',v('n')],['Mobile',v('p')],['Email',v('e')],['Service',v('t')],['State',v('c')],['Notes',v('m')]])});
+document.getElementById('enq2').addEventListener('submit',function(e){e.preventDefault();sendForm(this,document.getElementById('ok2'),[['Name',v('cn')],['Mobile',v('cp')],['Site type',v('ct')],['Guards needed',v('cg')],['Notes',v('cm')]])});
+
+   
 /* IST clock */
 var fmt;try{fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})}catch(e){fmt=null}
 function ist(){
